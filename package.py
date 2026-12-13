@@ -16,8 +16,7 @@ accent danger overlay scrim titlebar_bg dock_bg sidebar_bg card_bg timeline_trac
 timeline_buffer timeline_fill timeline_ab timeline_marker
 """.split())
 THEME_FIELDS = COLOR_FIELDS | set("""
-name mode titlebar_height dock_height row_height corner_radius density
-preferred_chrome_style ui_font mono_font
+name mode titlebar_height dock_height row_height corner_radius ui_font mono_font
 """.split())
 
 
