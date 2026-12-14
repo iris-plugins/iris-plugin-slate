@@ -16,8 +16,7 @@ accent danger overlay scrim titlebar_bg dock_bg sidebar_bg card_bg timeline_trac
 timeline_buffer timeline_fill timeline_ab timeline_marker
 """.split())
 THEME_FIELDS = COLOR_FIELDS | set("""
-name mode titlebar_height dock_height row_height corner_radius density
-preferred_chrome_style ui_font mono_font
+name mode titlebar_height dock_height row_height corner_radius ui_font mono_font
 """.split())
 
 
@@ -33,6 +32,8 @@ def validate_manifest(manifest):
         raise ValueError("manifest 'id' must be a safe package filename")
     if manifest.get("protocol") != 2 or manifest.get("abi") != 2:
         raise ValueError("manifest must declare protocol=2 and abi=2")
+    if manifest.get("api_version") != "0.0.2":
+        raise ValueError('manifest must declare api_version="0.0.2"')
     for field, limit in (("name", 256), ("version", 64)):
         value = manifest.get(field)
         if not isinstance(value, str) or not value.strip() or len(value.encode("utf-8")) > limit:
