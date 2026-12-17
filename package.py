@@ -32,8 +32,8 @@ def validate_manifest(manifest):
         raise ValueError("manifest 'id' must be a safe package filename")
     if manifest.get("protocol") != 2 or manifest.get("abi") != 2:
         raise ValueError("manifest must declare protocol=2 and abi=2")
-    if manifest.get("api_version") != "0.0.2":
-        raise ValueError('manifest must declare api_version="0.0.2"')
+    if manifest.get("api_version") != "0.0.3":
+        raise ValueError('manifest must declare api_version="0.0.3"')
     for field, limit in (("name", 256), ("version", 64)):
         value = manifest.get(field)
         if not isinstance(value, str) or not value.strip() or len(value.encode("utf-8")) > limit:
