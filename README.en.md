@@ -2,6 +2,8 @@
 
 # Slate Minimal (`community.slate`)
 
+For Iris v0.0.43, use release 0.1.4 (API `0.0.3`). If already installed from GitHub, check for updates in Settings → Plugins to keep your existing data.
+
 A cool-gray, sharp-cornered minimal dark theme for [Iris](https://github.com/Alpenl/iris), paired with Iris's **Floating** chrome style. Inspired by the Zed editor; unofficial, unaffiliated with Zed Industries, and contains no Zed code, icons, or font assets.
 
 ## What's Included
@@ -15,7 +17,6 @@ A cool-gray, sharp-cornered minimal dark theme for [Iris](https://github.com/Alp
 
 ## Notes
 
-- Declarative shell capabilities (hidden titlebar, bottom-hover dock, sidebar app entries, divider hiding) are supported by Iris `v0.0.26+` (`Minimal` / `shell` spec); `community.slate` intentionally stays on the standard `floating` chrome preset without hiding the titlebar permanently.
 - macOS outer window frame corner radius is controlled by macOS itself and cannot be overridden to square corners by a theme.
 
 ## Permissions
@@ -33,7 +34,7 @@ A cool-gray, sharp-cornered minimal dark theme for [Iris](https://github.com/Alp
 
 ## Compatibility & Verified Platforms
 
-- **Iris version**: Protocol 2 / ABI 2, Plugin API `0.0.1` (`Iris v0.0.27+`; compatible with the two-page sidebar in `v0.0.29+`).
+- **Iris v0.0.43** · Protocol 2 / ABI 2 · API `0.0.3`.
 - **macOS**: Verified on 2026-12-06 against Iris `acc2737` (install, activation, Floating auto-hide/reveal, sidebar toggle, narrow window, 1.35× UI scale, fullscreen roundtrip, restart persistence, and Reset Appearance).
 - **Windows**: Verified on 2026-12-11 against Iris `v0.0.29` (`5a7951d`, Windows x64, 175% DPI) via `scripts/plugin-ui-harness.py` (`slate-minimal` theme activation, 165/165 matrix sweep with 0 color/contrast/overlap errors, `row_height: 24` single-line list alignment, and `reset_appearance`).
 
