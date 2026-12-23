@@ -10,7 +10,7 @@ A cool-gray, sharp-cornered minimal dark theme for [Iris](https://github.com/Alp
 
 - Cool-gray dark surface palette with muted blue accents (`#74ADE8`).
 - Sharp-cornered controls (`corner_radius: 0`, while avatars and status dots stay circular).
-- Subtle yet visible dividers respecting Iris's host contrast guardrails.
+- Subtle yet visible dividers.
 - System UI font + `IBM Plex Mono` (bundled in Iris), with no custom icon overrides.
 - Goes well with a frameless window and floating controls. These are Iris settings, and the theme doesn't change them. When you watch media on its own with the sidebar closed, the top bar and controls hide automatically; the top bar stays visible on the home screen and while the sidebar is open.
 - Fully compatible with Iris's two-page sidebar (`Playlist / Browse`) using existing theme tokens (`sidebar_bg`, `window_bg`, `selected`, `hover`, `card_bg`, `line`, `scrim`, `accent`, `row_height: 24`) — no extra theme keys required.
