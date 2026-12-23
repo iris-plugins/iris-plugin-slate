@@ -2,7 +2,7 @@
 
 # Slate Minimal (`community.slate`)
 
-For Iris v0.0.43, use release 0.1.4 (API `0.0.3`). If already installed from GitHub, check for updates in Settings → Plugins to keep your existing data.
+For Iris v0.0.43 and later, including v0.0.59, use release 0.1.4 (API `0.0.3`). If already installed from GitHub, check for updates in Settings → Plugins to keep your existing data.
 
 A cool-gray, sharp-cornered minimal dark theme for [Iris](https://github.com/Alpenl/iris). It goes well with Iris's frameless window and floating controls. Inspired by the Zed editor; unofficial, unaffiliated with Zed Industries, and contains no Zed code, icons, or font assets.
 
@@ -34,7 +34,7 @@ A cool-gray, sharp-cornered minimal dark theme for [Iris](https://github.com/Alp
 
 ## Compatibility & Verified Platforms
 
-- **Iris v0.0.43** · Protocol 2 / ABI 2 · API `0.0.3`.
+- **Iris v0.0.43 or later** · Protocol 2 / ABI 2 · API `0.0.3`.
 - **macOS**: Verified on 2026-12-06 against Iris `acc2737` (install, activation, Floating auto-hide/reveal, sidebar toggle, narrow window, 1.35× UI scale, fullscreen roundtrip, restart persistence, and Reset Appearance).
 - **Windows**: Verified on 2026-12-11 against Iris `v0.0.29` (`5a7951d`, Windows x64, 175% DPI) via `scripts/plugin-ui-harness.py` (`slate-minimal` theme activation, 165/165 matrix sweep with 0 color/contrast/overlap errors, `row_height: 24` single-line list alignment, and `reset_appearance`).
 
